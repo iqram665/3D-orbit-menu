@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fixed 3D Orbit Menu (Readable Text)</title>
+    <!-- আইকনের জন্য FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h2 class="title">3D <span style="color: #e91e63;">Orbit</span> Menu</h2>
+
+    <div class="scene">
+        <!-- ২ডি অরবিট কন্টেইনার -->
+        <div class="orbit-wrap">
+            
+            <!-- ফেসবুক -->
+            <div class="orbit-item facebook" onclick="toggleCard(this)">
+                <div class="icon-box"><i class="fab fa-facebook-f"></i></div>
+                <div class="profile-card">
+                    <div class="avatar">FB</div>
+                    <div class="info">
+                        <h4>Iqramul_haque</h4>
+                        <p>@iqramul_haque</p>
+                        <span>Iqram</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ইনস্টাগ্রাম -->
+            <div class="orbit-item instagram" onclick="toggleCard(this)">
+                <div class="icon-box"><i class="fab fa-instagram"></i></div>
+                <div class="profile-card">
+                    <div class="avatar">IG</div>
+                    <div class="info">
+                        <h4>IQRAM</h4>
+                        <p>@iqram.design</p>
+                        <span>5K+ Followers</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- লিঙ্কডইন -->
+            <div class="orbit-item linkedin" onclick="toggleCard(this)">
+                <div class="icon-box"><i class="fab fa-linkedin-in"></i></div>
+                <div class="profile-card">
+                    <div class="avatar">LI</div>
+                    <div class="info">
+                        <h4>Iqramul Haque</h4>
+                        <p>@in/fardin-dev</p>
+                        <span>500+ Connections</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ডিসকর্ড -->
+            <div class="orbit-item discord" onclick="toggleCard(this)">
+                <div class="icon-box"><i class="fab fa-discord"></i></div>
+                <div class="profile-card">
+                    <div class="avatar">DC</div>
+                    <div class="info">
+                        <h4>Fardin_Dev</h4>
+                        <p>fardin#6651</p>
+                        <span>Online</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
